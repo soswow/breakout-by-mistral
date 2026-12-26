@@ -14,3 +14,11 @@ Open `index.html` directly in a browser. No server, install, or build step is ne
 - **M:** toggle sound
 
 Clear all five levels before losing three lives. Bricks can drop power-ups for a wider paddle, slow motion, multiball, or an extra life. Sound is synthesized with the Web Audio API, and the high score is saved locally when browser storage is available.
+
+## Deploy to GitHub Pages
+
+The included GitHub Actions workflow publishes the game whenever changes are pushed to `main`. It can also be started manually from the **Actions** tab.
+
+For the first deployment, open **Settings → Pages** in the repository and set **Build and deployment → Source** to **GitHub Actions**. After the next workflow run finishes, open **Settings → Pages** to find the game's URL. For a project site, it will normally be `https://<username>.github.io/<repository>/`.
+
+No build dependencies or secrets are required.
