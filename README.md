@@ -1,6 +1,8 @@
 # Neon Breakout
 
-A dependency-free Breakout/Arkanoid game for modern browsers.
+A dependency-free Breakout/Arkanoid game. Was made as a test of locally running Mistral LLM capabilities. You can find exact prompt I've used [./PROMPT.md](./PROMPT.md)
+
+You can play at [https://soswow.github.io/breakout-by-mistral/](https://soswow.github.io/breakout-by-mistral/)
 
 ## Play
 
